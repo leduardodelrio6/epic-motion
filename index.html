@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Epic Motion High Performance Dance Studio - Academia de danza en Torreón. Ballet, Hip-hop y Contemporáneo. Consciente, Constante, Correcto.">
+    <meta name="theme-color" content="#0A0A0A">
+
+    <!-- Preconnect para fuentes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Critical CSS inline -->
+    <style>
+        /* Critical CSS - Above the fold */
+        :root {
+            --color-black: #0A0A0A;
+            --color-white: #FFFFFF;
+            --color-gold: #C9A227;
+            --color-silver: #CCCCCC;
+            --color-gray: #2A2A2A;
+            --font-montserrat: 'Montserrat', sans-serif;
+            --font-inter: 'Inter', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-inter);
+            background-color: var(--color-black);
+            color: var(--color-white);
+            overflow-x: hidden;
+        }
+
+    </style>
+
+    <!-- Fuentes de Google - Optimizadas -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;700;800&family=Inter:wght@400;500;600&family=Cormorant+Garamond:wght@600&display=swap" rel="stylesheet">
+
+    <!-- CSS Principal - Defer carga -->
+    <link rel="stylesheet" href="css/styles.css" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="css/styles.css"></noscript>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+
+    <title>Epic Motion - High Performance Dance Studio | Torreón</title>
+
+    <!-- Open Graph para redes sociales -->
+    <meta property="og:title" content="Epic Motion - High Performance Dance Studio">
+    <meta property="og:description" content="Impulsa el talento de tu hijo con danza profesional. Ballet, Hip-hop y Contemporáneo en Torreón.">
+    <meta property="og:image" content="assets/images/og-image.jpg">
+    <meta property="og:type" content="website">
+</head>
+<body>
+    <!-- Navbar -->
+    <header role="banner">
+        <nav class="navbar" role="navigation" aria-label="Navegación principal">
+            <div class="navbar-container">
+                <!-- Logo y Brand -->
+                <div class="navbar-brand">
+                    <button class="menu-toggle" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="mobile-menu">
+                        <span class="menu-line"></span>
+                        <span class="menu-line menu-line-gold"></span>
+                        <span class="menu-line"></span>
+                    </button>
+
+                    <a href="#hero" class="brand-link" aria-label="Epic Motion - Ir a inicio">
+                        <img src="logo.png" alt="Epic Motion logo" class="brand-logo brand-logo-dark" width="64" height="64">
+                        <img src="descarga (3).png" alt="Epic Motion logo" class="brand-logo brand-logo-light" width="64" height="64">
+                    </a>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="nav-links" id="mobile-menu" role="menu">
+                    <a href="#hero" class="nav-link active" role="menuitem">INICIO</a>
+                    <a href="#estilos" class="nav-link" role="menuitem">ESTILOS</a>
+                    <a href="#nosotros" class="nav-link" role="menuitem">NOSOTROS</a>
+                    <a href="#galeria" class="nav-link" role="menuitem">GALERÍA</a>
+                </div>
+
+                <!-- Dark Mode Toggle -->
+                <button class="theme-toggle" aria-label="Cambiar tema claro/oscuro" title="Cambiar tema">
+                    <svg class="theme-icon theme-icon-dark" width="20" height="20" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+                        <path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path>
+                    </svg>
+                    <svg class="theme-icon theme-icon-light" width="20" height="20" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true" style="display: none;">
+                        <path fill-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" clip-rule="evenodd"></path>
+                    </svg>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section" role="region" aria-labelledby="hero-title">
+            <div class="hero-background">
+                <picture>
+                    <source srcset="assets/images/hero-dancer-desktop.webp" type="image/webp">
+                    <source srcset="assets/images/hero-dancer-desktop.jpg" type="image/jpeg">
+                    <img src="assets/images/hero-dancer-desktop.jpg" alt="Epic Motion Dance Studio" width="1920" height="1080" loading="eager">
+                </picture>
+            </div>
+
+            <!-- Dancer Silhouettes -->
+            <div class="dancer-silhouettes" aria-hidden="true">
+                <!-- Silhouette 1: Arabesque -->
+                <svg class="silhouette silhouette-1" viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M100,50 Q95,45 90,50 Q85,55 90,60 Q95,65 100,60 Q105,55 100,50 Z M100,65 L100,120 M100,85 Q85,80 70,85 M100,85 Q115,80 130,85 M100,120 L85,180 M100,120 L115,180 M85,180 L80,220 M115,180 L160,165 M80,220 L75,240 M75,240 L70,260 M160,165 L190,160 M190,160 L195,158" fill="currentColor"/>
+                </svg>
+
+                <!-- Silhouette 2: Attitude -->
+                <svg class="silhouette silhouette-2" viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M100,45 Q95,40 90,45 Q85,50 90,55 Q95,60 100,55 Q105,50 100,45 Z M100,60 L100,115 M100,80 Q85,75 70,80 M100,80 Q115,75 130,80 M100,115 L90,175 M100,115 L110,150 M90,175 L85,215 M110,150 L125,140 M85,215 L80,235 M80,235 L75,255 M125,140 L135,135" fill="currentColor"/>
+                </svg>
+
+                <!-- Silhouette 3: Pirouette Prep -->
+                <svg class="silhouette silhouette-3" viewBox="0 0 200 300" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M100,48 Q95,43 90,48 Q85,53 90,58 Q95,63 100,58 Q105,53 100,48 Z M100,63 L100,118 M100,83 Q88,78 75,83 M100,83 Q112,78 125,83 M100,118 L95,178 M100,118 L105,178 M95,178 L90,218 M105,178 L110,218 M90,218 L85,238 M110,218 L115,238 M85,238 L80,258 M115,238 L120,258" fill="currentColor"/>
+                </svg>
+            </div>
+
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1 id="hero-title" class="hero-title">
+                    <span class="hero-title-epic">
+                        <span class="letter">E</span><span class="letter">P</span><span class="letter">I</span><span class="letter">C</span>
+                    </span>
+                    <br>
+                    <span class="hero-title-motion">
+                        <span class="letter">M</span><span class="letter">O</span><span class="letter">T</span><span class="letter">I</span><span class="letter">O</span><span class="letter">N</span>
+                    </span>
+                </h1>
+                <p class="hero-subtitle">HIGH PERFORMANCE DANCE STUDIO</p>
+                <div class="hero-divider"></div>
+                <p class="hero-slogan">Consciente · Constante · Correcto</p>
+                <a href="#contacto" class="btn btn-primary">
+                    AGENDA CLASE DE PRUEBA
+                    <svg class="btn-icon" width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                    </svg>
+                </a>
+            </div>
+        </section>
+
+        <!-- Las 3 Cs Section -->
+        <section id="valores" class="tres-cs-section" role="region" aria-labelledby="valores-title">
+            <!-- Wave Divider -->
+            <div class="wave-divider">
+                <svg viewBox="0 0 1200 120" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M0,0 C300,80 600,80 900,20 C1050,0 1150,0 1200,10 L1200,120 L0,120 Z" fill="currentColor"/>
+                </svg>
+            </div>
+
+            <div class="container">
+                <h2 id="valores-title" class="section-title">
+                    <span class="title-highlight">LA DISCIPLINA</span><br><span class="title-light">QUE NOS DEFINE</span>
+                </h2>
+
+                <div class="cards-grid">
+                    <article class="value-card" tabindex="0">
+                        <span class="card-number" aria-hidden="true">01</span>
+                        <h3 class="card-title">CONSCIENTE</h3>
+                        <p class="card-description">
+                            Cada movimiento tiene un propósito. Enseñamos a nuestros alumnos a entender su cuerpo, su técnica y su arte con plena conciencia.
+                        </p>
+                    </article>
+
+                    <article class="value-card value-card-highlight" tabindex="0">
+                        <span class="card-number card-number-highlight" aria-hidden="true">02</span>
+                        <h3 class="card-title">CONSTANTE</h3>
+                        <p class="card-description">
+                            La excelencia no es un acto, es un hábito. El progreso llega con la práctica diaria, la perseverancia y el compromiso inquebrantable.
+                        </p>
+                    </article>
+
+                    <article class="value-card" tabindex="0">
+                        <span class="card-number" aria-hidden="true">03</span>
+                        <h3 class="card-title">CORRECTO</h3>
+                        <p class="card-description">
+                            La técnica impecable es nuestra base. Formamos bailarines con fundamentos sólidos que los acompañan toda la vida.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Estilos Section -->
+        <section id="estilos" class="estilos-section" role="region" aria-labelledby="estilos-title">
+            <div class="container">
+                <h2 id="estilos-title" class="section-title">
+                    <span class="title-highlight">TRES DISCIPLINAS,</span><br><span class="title-light">UN MISMO ESPÍRITU</span>
+                </h2>
+
+                <div class="estilos-grid">
+                    <article class="estilo-card">
+                        <div class="estilo-image">
+                            <picture>
+                                <source srcset="assets/images/ballet.webp" type="image/webp">
+                                <source srcset="assets/images/ballet.jpg" type="image/jpeg">
+                                <img src="assets/images/ballet.jpg" alt="Clase de ballet en Epic Motion" loading="lazy" width="400" height="500">
+                            </picture>
+                        </div>
+                        <div class="estilo-content">
+                            <h3 class="estilo-title">BALLET</h3>
+                            <p class="estilo-description">La base de toda danza. Elegancia, disciplina y técnica clásica que construye fundamentos sólidos.</p>
+                        </div>
+                    </article>
+
+                    <article class="estilo-card">
+                        <div class="estilo-image">
+                            <picture>
+                                <source srcset="assets/images/hiphop.webp" type="image/webp">
+                                <source srcset="assets/images/hiphop.jpg" type="image/jpeg">
+                                <img src="assets/images/hiphop.jpg" alt="Clase de hip-hop en Epic Motion" loading="lazy" width="400" height="500">
+                            </picture>
+                        </div>
+                        <div class="estilo-content">
+                            <h3 class="estilo-title">URBANO / HIP-HOP</h3>
+                            <p class="estilo-description">Energía, ritmo y expresión urbana. Estilo contemporáneo que conecta con la cultura actual.</p>
+                        </div>
+                    </article>
+
+                    <article class="estilo-card">
+                        <div class="estilo-image">
+                            <picture>
+                                <source srcset="assets/images/contemporaneo.webp" type="image/webp">
+                                <source srcset="assets/images/contemporaneo.jpg" type="image/jpeg">
+                                <img src="assets/images/contemporaneo.jpg" alt="Clase de danza contemporánea en Epic Motion" loading="lazy" width="400" height="500">
+                            </picture>
+                        </div>
+                        <div class="estilo-content">
+                            <h3 class="estilo-title">CONTEMPORÁNEO</h3>
+                            <p class="estilo-description">Libertad y creatividad. Expresión artística que combina técnica con emoción pura.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Por qué Epic Section -->
+        <section id="nosotros" class="nosotros-section" role="region" aria-labelledby="nosotros-title">
+            <div class="container">
+                <h2 id="nosotros-title" class="section-title">
+                    <span class="title-highlight">DALE A TU HIJO</span><br><span class="title-light">EL MEJOR INICIO</span>
+                </h2>
+
+                <div class="nosotros-content">
+                    <p class="lead-text">
+                        En Epic Motion no solo enseñamos pasos de danza, formamos artistas completos y seres humanos íntegros.
+                    </p>
+                    <ul class="benefits-list">
+                        <li>
+                            <svg class="check-icon" width="24" height="24" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                            </svg>
+                            <span><strong>Instructores certificados</strong> con experiencia profesional</span>
+                        </li>
+                        <li>
+                            <svg class="check-icon" width="24" height="24" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                            </svg>
+                            <span><strong>Instalaciones de primer nivel</strong> diseñadas para el aprendizaje óptimo</span>
+                        </li>
+                        <li>
+                            <svg class="check-icon" width="24" height="24" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                            </svg>
+                            <span><strong>Metodología probada</strong> que desarrolla disciplina y confianza</span>
+                        </li>
+                        <li>
+                            <svg class="check-icon" width="24" height="24" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                            </svg>
+                            <span><strong>Grupos reducidos</strong> para atención personalizada</span>
+                        </li>
+                        <li>
+                            <svg class="check-icon" width="24" height="24" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                            </svg>
+                            <span><strong>Presentaciones regulares</strong> para desarrollar confianza escénica</span>
+                        </li>
+                    </ul>
+                    <a href="#contacto" class="btn btn-primary">AGENDA CLASE DE PRUEBA</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Galería Section -->
+        <section id="galeria" class="galeria-section" role="region" aria-labelledby="galeria-title">
+            <div class="container">
+                <h2 id="galeria-title" class="section-title">
+                    <span class="title-highlight">NUESTRAS</span><br><span class="title-light">PRESENTACIONES</span>
+                </h2>
+
+                <!-- Videos se renderizan dinámicamente desde EDITABLE_VIDEOS_DATA -->
+                <div class="gallery-grid"></div>
+
+                <p class="gallery-note">
+                    Síguenos en <a href="https://www.tiktok.com/@epicmotionds" target="_blank" rel="noopener noreferrer">TikTok @epicmotionds</a> para ver más contenido de nuestras presentaciones
+                </p>
+            </div>
+        </section>
+
+        <!-- CTA Final Section -->
+        <section id="contacto" class="cta-section" role="region" aria-labelledby="cta-title">
+            <div class="container">
+                <div class="cta-gold-line" aria-hidden="true"></div>
+                <h2 id="cta-title" class="section-title text-center">
+                    <span class="title-highlight">¿LISTO PARA EL</span><br><span class="title-light">PRIMER PASO?</span>
+                </h2>
+
+                <p class="cta-text">
+                    Agenda una clase de prueba gratuita y descubre el potencial de tu hijo en Epic Motion.
+                </p>
+
+                <a href="#contacto" class="btn btn-primary btn-large">CLASE DE PRUEBA GRATUITA</a>
+
+                <div class="social-buttons">
+                    <a href="https://instagram.com/epicmotiondancestudio"
+                       class="btn btn-social-compact"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="Síguenos en Instagram">
+                        <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                        </svg>
+                        <span>@epicmotiondancestudio</span>
+                    </a>
+
+                    <a href="https://facebook.com/epicmotiondancestudio"
+                       class="btn btn-social-compact"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="Síguenos en Facebook">
+                        <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                        </svg>
+                        <span>epicmotiondancestudio</span>
+                    </a>
+
+                    <a href="https://www.tiktok.com/@epicmotionds"
+                       class="btn btn-social-compact"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="Síguenos en TikTok">
+                        <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+                        </svg>
+                        <span>@epicmotionds</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo" class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="logo.png" alt="Epic Motion logo" class="footer-logo-dark" width="48" height="48">
+                    <img src="descarga (3).png" alt="Epic Motion logo" class="footer-logo-light" width="48" height="48">
+                    <div class="footer-brand-text">
+                        <span class="footer-brand-name">EPIC MOTION</span>
+                        <span class="footer-brand-subtitle">HIGH PERFORMANCE DANCE STUDIO</span>
+                        <span class="footer-slogan">Consciente · Constante · Correcto</span>
+                    </div>
+                </div>
+
+                <div class="footer-info">
+                    <p><strong>Ubicación:</strong> Torreón, Coahuila, México</p>
+                    <p>&copy; 2026 Epic Motion. Todos los derechos reservados.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal de Reserva de Clases -->
+    <div id="reservaModal" class="modal-reserva" role="dialog" aria-labelledby="modal-title" aria-hidden="true">
+        <div class="modal-overlay"></div>
+        <div class="modal-content">
+            <button type="button" class="modal-close" aria-label="Cerrar modal">
+                <svg width="24" height="24" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                </svg>
+            </button>
+
+            <h2 id="modal-title" class="modal-title">RESERVA TU CLASE DE PRUEBA</h2>
+
+            <!-- Tabs de Disciplinas -->
+            <div class="modal-tabs" role="tablist">
+                <button type="button" class="modal-tab active" role="tab" data-disciplina="ballet" aria-selected="true">
+                    Ballet
+                </button>
+                <button type="button" class="modal-tab" role="tab" data-disciplina="hiphop" aria-selected="false">
+                    Hip-hop
+                </button>
+                <button type="button" class="modal-tab" role="tab" data-disciplina="contemporaneo" aria-selected="false">
+                    Contemporáneo
+                </button>
+            </div>
+
+            <!-- Navegación de Semanas -->
+            <div class="modal-navigation">
+                <button type="button" class="nav-arrow" aria-label="Semana anterior">
+                    <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"/>
+                    </svg>
+                </button>
+                <span class="nav-week-label">Esta semana</span>
+                <button type="button" class="nav-arrow" aria-label="Semana siguiente">
+                    <svg width="20" height="20" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Grid de Clases Disponibles -->
+            <div class="clases-grid" id="clasesGrid">
+                <!-- Las tarjetas se generan dinámicamente con JavaScript -->
+            </div>
+
+            <!-- Texto Informativo -->
+            <p class="modal-info">
+                Estos son los horarios disponibles para tu clase de prueba.
+                <strong>Al presentarte en mostrador, menciona que viste esta fecha en la página web.</strong>
+            </p>
+        </div>
+    </div>
+
+    <!-- JavaScript - Defer para no bloquear renderizado -->
+    <script src="js/main.js" defer></script>
+</body>
+</html>

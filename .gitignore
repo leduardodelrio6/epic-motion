@@ -1,0 +1,45 @@
+# Epic Motion - Git Ignore
+
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+dist/
+build/
+.cache/
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+*.log
+
+# Images temporales (mantener solo las optimizadas)
+# Uncomment si quieres ignorar originales después de optimizar:
+# *.jpg
+# *.jpeg
+# *.png
+# !logo.jpg
+
+# Archivos de respaldo
+*.bak
+*.tmp
+*.temp
+
+# Service Worker cache (si se implementa)
+sw.js.map
+workbox-*.js
